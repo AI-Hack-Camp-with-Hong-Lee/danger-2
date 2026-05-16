@@ -1,0 +1,363 @@
+* {
+  border: none;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  background-color: #fafafa;
+  color: #262626;
+}
+
+main {
+  min-height: calc(100vh - 120px);
+  margin: auto;
+  max-width: 935px;
+  padding: 32px 20px 20px;
+}
+
+a {
+  text-decoration: none;
+}
+
+h1 {
+  margin: 20px 0;
+}
+
+ul {
+  list-style: none;
+}
+
+.flex {
+  display: flex;
+}
+
+.direction-column {
+  flex-direction: column;
+}
+
+.justify-content-center {
+  justify-content: center;
+}
+
+.align-items-center {
+  align-items: center;
+}
+
+.flex-wrap {
+  flex-wrap: wrap;
+}
+
+.panel {
+  margin-bottom: 10px;
+  border: 1px solid #dbdbdb;
+  background-color: #fff;
+  padding: 10px;
+}
+
+#auth {
+  width: 100%;
+  max-width: 350px;
+}
+
+#mobile {
+  width: min(52vw, 454px);
+  justify-content: center;
+}
+
+#mobile img {
+  width: min(100%, 454px);
+  height: auto;
+  display: block;
+}
+
+.login-with-fb,
+form {
+  width: 100%;
+}
+
+.register,
+form {
+  padding: 30px 20px;
+}
+
+.login h1 img {
+  width: 175px;
+  height: auto;
+}
+
+.login-with-fb {
+  padding: 30px 20px 16px;
+}
+
+form .sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+}
+
+form input {
+  width: 100%;
+  margin-bottom: 8px;
+  border: 1px solid #dbdbdb;
+  border-radius: 3px;
+  background-color: #fafafa;
+  padding: 10px;
+  color: #262626;
+  font-size: 12px;
+}
+
+form input::placeholder {
+  color: #808080;
+}
+
+form input:focus {
+  border: 1px solid #808080;
+  outline: none;
+}
+
+form button {
+  width: 100%;
+  height: 35px;
+  margin-top: 10px;
+  border-radius: 5px;
+  background-color: #0095f6;
+  color: #fff;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.separator {
+  padding: 0 20px;
+}
+
+.separator span {
+  width: calc(100% - 10px);
+  height: 1px;
+  background-color: #dbdbdb;
+}
+
+.separator span:first-child {
+  margin-right: 10px;
+}
+
+.separator span:last-child {
+  margin-left: 10px;
+}
+
+.separator .or {
+  color: #808080;
+  font-size: 13px;
+  font-weight: bold;
+  white-space: nowrap;
+}
+
+.login-with-fb a {
+  color: #385185;
+}
+
+.login-with-fb > a {
+  font-size: 12px;
+}
+
+.login-with-fb div a {
+  font-weight: bold;
+}
+
+.login-with-fb div {
+  margin-bottom: 15px;
+}
+
+.demo-notice {
+  min-height: 36px;
+  padding: 0 22px 18px;
+  color: #737373;
+  font-size: 12px;
+  line-height: 1.5;
+  text-align: center;
+}
+
+.register * {
+  font-size: 14px;
+}
+
+.register a {
+  color: #0095f6;
+  font-weight: bold;
+}
+
+.register p {
+  margin-right: 5px;
+}
+
+.app-download {
+  padding: 15px;
+}
+
+.app-download p {
+  padding: 10px 0;
+  font-size: 14px;
+}
+
+.app-download img {
+  height: 40px;
+  margin: 0 5px;
+}
+
+footer {
+  margin: 0 auto 30px;
+  max-width: 935px;
+  padding: 0 20px;
+}
+
+footer ul {
+  margin-bottom: 18px;
+}
+
+footer ul li {
+  margin: 0 10px 10px;
+}
+
+footer ul li a {
+  color: #385185;
+}
+
+footer .copyright {
+  color: #808080;
+}
+
+footer ul li a,
+footer .copyright {
+  font-size: 12px;
+  font-weight: bold;
+  text-align: center;
+}
+
+.phishing-alert {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  background:
+    radial-gradient(circle at 50% 20%, rgba(255, 75, 75, 0.32), transparent 28rem),
+    rgba(13, 18, 28, 0.78);
+  backdrop-filter: blur(7px);
+  padding: 24px;
+}
+
+.phishing-alert.is-visible {
+  display: flex;
+}
+
+.phishing-alert__panel {
+  width: min(100%, 580px);
+  border: 5px solid #ff1f1f;
+  border-radius: 16px;
+  background:
+    linear-gradient(180deg, #fff, #fff8f8);
+  padding: 34px 30px 30px;
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.35);
+  text-align: center;
+}
+
+.phishing-alert__eyebrow {
+  width: max-content;
+  max-width: 100%;
+  margin: 0 auto 16px;
+  border-radius: 999px;
+  background: #d60000;
+  color: #fff;
+  padding: 9px 15px;
+  font-size: 15px;
+  font-weight: 900;
+  line-height: 1.25;
+}
+
+.phishing-alert h2 {
+  margin: 0 0 18px;
+  color: #d60000;
+  font-size: 36px;
+  line-height: 1.16;
+}
+
+.alert-copy {
+  margin: 0;
+  color: #202124;
+  font-size: 17px;
+  line-height: 1.65;
+}
+
+.warning-line {
+  margin-top: 22px;
+  border: 1px solid #ffb8b8;
+  border-radius: 10px;
+  background: #fff0f0;
+  padding: 14px 16px;
+  color: #8a0000;
+  font-size: 18px;
+  font-weight: 900;
+  line-height: 1.45;
+}
+
+.phishing-alert button {
+  width: 100%;
+  height: 44px;
+  margin-top: 24px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #d60000, #ff5a1f);
+  color: #fff;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 800;
+  box-shadow: 0 12px 24px rgba(214, 0, 0, 0.24);
+}
+
+@media screen and (max-width: 767px) {
+  main {
+    min-height: auto;
+    margin: 20px auto 36px;
+    padding: 0 0 12px;
+  }
+
+  #mobile {
+    display: none;
+  }
+
+  #auth {
+    max-width: 350px;
+    margin: 0 auto;
+  }
+
+  .panel {
+    border-right: 0;
+    border-left: 0;
+  }
+
+  footer .copyright,
+  footer ul li a {
+    font-size: 12px;
+  }
+
+  .phishing-alert__panel {
+    padding: 28px 20px 24px;
+  }
+
+  .phishing-alert h2 {
+    font-size: 28px;
+  }
+
+  .alert-copy {
+    font-size: 16px;
+  }
+
+  .warning-line {
+    font-size: 16px;
+  }
+}

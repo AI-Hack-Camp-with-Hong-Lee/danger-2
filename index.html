@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./styles.css" />
+    <link rel="icon" type="image/png" href="./img/insta-fav.ico" />
+    <title>Instagram login mockup</title>
+  </head>
+  <body>
+    <main class="flex align-items-center justify-content-center">
+      <section id="mobile" class="flex" aria-hidden="true">
+        <img src="./img/instagram-celular.png" alt="" />
+      </section>
+
+      <section id="auth" class="flex direction-column">
+        <div class="panel login flex direction-column">
+          <h1 title="Instagram" class="flex justify-content-center">
+            <img
+              src="./img/instagram-logo.png"
+              alt="Instagram logo"
+              title="Instagram logo"
+            />
+          </h1>
+
+          <form id="loginForm">
+            <label for="email" class="sr-only">
+              전화번호, 사용자 이름 또는 이메일
+            </label>
+            <input
+              id="email"
+              name="email"
+              placeholder="전화번호, 사용자 이름 또는 이메일"
+              autocomplete="off"
+            />
+
+            <label for="password" class="sr-only">비밀번호</label>
+            <input
+              id="password"
+              name="password"
+              type="password"
+              placeholder="비밀번호"
+              autocomplete="new-password"
+            />
+
+            <button type="submit">로그인</button>
+          </form>
+
+          <div class="flex separator align-items-center">
+            <span></span>
+            <div class="or">또는</div>
+            <span></span>
+          </div>
+
+          <div class="login-with-fb flex direction-column align-items-center">
+            <div>
+              <a href="#">Facebook으로 로그인</a>
+            </div>
+            <a href="#">비밀번호를 잊으셨나요?</a>
+          </div>
+
+          <p id="demoNotice" class="demo-notice" role="status">
+            큐싱 위험 체험용 화면입니다. 로그인 정보는 전송되거나 저장되지
+            않습니다.
+          </p>
+        </div>
+
+        <div class="panel register flex justify-content-center">
+          <p>계정이 없으신가요?</p>
+          <a href="#">가입하기</a>
+        </div>
+
+        <div class="app-download flex direction-column align-items-center">
+          <p>앱을 다운로드하세요.</p>
+          <div class="flex justify-content-center">
+            <img src="./img/apple-button.png" alt="App Store" />
+            <img src="./img/googleplay-button.png" alt="Google Play" />
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <ul class="flex flex-wrap justify-content-center">
+        <li><a href="#">소개</a></li>
+        <li><a href="#">도움말</a></li>
+        <li><a href="#">개인정보처리방침</a></li>
+        <li><a href="#">약관</a></li>
+        <li><a href="#">위치</a></li>
+        <li><a href="#">언어</a></li>
+      </ul>
+      <p class="copyright">Template source: laisfrigerio/instagram-clone-login-page</p>
+    </footer>
+
+    <div class="phishing-alert" id="phishingAlert" role="alert" aria-live="assertive">
+      <div class="phishing-alert__panel">
+        <p class="phishing-alert__eyebrow">잠깐, 방금 속을 뻔했습니다</p>
+        <h2>당신도 큐싱 피해자가 될 수 있습니다</h2>
+        <p class="alert-copy">
+          QR코드는 겉으로 봐서는 안전한지 알 수 없습니다. 식당 메뉴판,
+          택배 안내, 이벤트 쿠폰처럼 보여도 가짜 로그인 페이지로 연결되어
+          아이디와 비밀번호를 빼앗길 수 있습니다.
+        </p>
+        <p class="warning-line">
+          QR을 찍기 전, 주소와 출처를 먼저 확인하세요.
+        </p>
+        <button type="button" id="closeAlert">확인</button>
+      </div>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
